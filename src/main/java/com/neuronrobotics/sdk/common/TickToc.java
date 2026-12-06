@@ -24,7 +24,7 @@ public class TickToc {
 				m = m + " from last event " + df.format(diffms / 1000.0) + " seconds ";
 			}
 			m = m + " " + message;
-			System.out.println(m);
+			Log.debug(m);
 		}
 	}
 
@@ -52,7 +52,7 @@ public class TickToc {
 			p.print(start, previous);
 			previous = p;
 		}
-		System.out.println("End TickToc " + System.currentTimeMillis() + "\n\n");
+		Log.debug("End TickToc " + System.currentTimeMillis());
 
 		clear();
 	}
@@ -66,7 +66,7 @@ public class TickToc {
 		if (!enabled)
 			clear();
 		else {
-			System.out.println("\n\nStart TickToc " + System.currentTimeMillis());
+			Log.debug("Start TickToc " + System.currentTimeMillis());
 			tic("Tick Tock start");
 		}
 	}
